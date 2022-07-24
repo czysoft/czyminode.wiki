@@ -1,4 +1,4 @@
-![image](img/ED00397-500.jpg)
+![image](https://[raw.githubusercontent.com](https://raw.githubusercontent.com/czysoft/czyminode/master/img/ED00397-500.jpg)/czysoft/czyminode/master/img/ED00397-500.jpg)
 本来这是套不错的模块，但是扩展不更新好多年了，已经不支持v2以上的核心板。
 所以我自己写了一套
 
