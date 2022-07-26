@@ -1,0 +1,1 @@
+[ssd 1306 oled test](https://makecode.microbit.org/_MhEfkATKeRTt)
